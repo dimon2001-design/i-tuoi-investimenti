@@ -1,9 +1,12 @@
 {
- "codice": 2,
- "nome": "1.1",
+ "codice": 3,
+ "nome": "1.2",
  "novita": [
-  "Ora l'app ti avvisa quando c'è una versione nuova."
+  "Codice di sicurezza all'apertura, anche con l'impronta.",
+  "Scenari senza Claude: 2008, Covid, 2022 e dazi con i prezzi veri, watchlist compresa.",
+  "Un pulsante rotondo per Claude in ogni pagina, da spostare dove vuoi.",
+  "Nuova pagina L'app: aspetto, codice, Claude e tutti gli aggiornamenti."
  ],
  "file": "I-tuoi-investimenti.apk",
- "sha256": "2b916e574f20419ec03a8a24940320e0a5da3241f964d0fbbf85d8d8a0feb053"
+ "sha256": "9939806966e47710aa2a0706d3e22815e4cb6f722a1acfc4d59184018d4b6af9"
 }
